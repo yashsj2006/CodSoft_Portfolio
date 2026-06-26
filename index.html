@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yash Sanjay - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome CDN for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Netflix-style Intro Animation -->
+    <div class="intro-overlay">
+        <!-- The Spectrum Lines (Hidden initially) -->
+        <div class="spectrum-layer layer-1"></div>
+        <div class="spectrum-layer layer-2"></div>
+        <div class="spectrum-layer layer-3"></div>
+
+        <div class="intro-y-container">
+            <div class="y-left-wrapper"><div class="y-left-inner"></div></div>
+            <div class="y-right-wrapper"><div class="y-right-inner"></div></div>
+            <div class="y-bottom-wrapper"><div class="y-bottom-inner"></div></div>
+            <!-- Light Sweep -->
+            <div class="y-sweep"></div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="nav-left">
+            <div class="logo">YASH SANJAY</div>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#certifications">Certifications</a>
+            </nav>
+        </div>
+        <div class="nav-right">
+            <a href="Yash_Sanjay_Resume.pdf" class="btn btn-download" target="_blank">
+                <i class="fas fa-file-pdf"></i> Resume
+            </a>
+            <div class="mobile-menu-icon">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero / Billboard Section -->
+    <section id="home" class="hero-billboard">
+        <video autoplay loop muted playsinline class="hero-video-bg">
+            <source src="daredevil.mp4" type="video/mp4">
+        </video>
+        <div class="hero-vignette"></div>
+        <div class="hero-info">
+            <h1 class="hero-title">Yash Sanjay</h1>
+            <div class="hero-metadata">
+                <span class="match">98% Match</span>
+                <span class="year">2026</span>
+                <span class="rating">CGPA 8.42</span>
+                <span class="resolution">HD</span>
+            </div>
+            <p class="hero-description">
+                Computer Engineering student at Don Bosco Institute of Technology, Mumbai. Passionate about building robust backend systems, dynamic user interfaces, and scalable applications.
+            </p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">
+                    <i class="fas fa-play"></i> View Work
+                </a>
+                <a href="#about" class="btn btn-secondary">
+                    <i class="fas fa-info-circle"></i> More Info
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="content-section">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-container">
+            <div class="about-image">
+                <img src="yash.jpeg" alt="Yash Sanjay Profile Picture">
+            </div>
+            <div class="about-details">
+                <p>Hello! I am a passionate Computer Engineering student focused on full-stack development. I enjoy exploring emerging technologies and applying them to solve real-world problems.</p>
+                <ul class="contact-info">
+                    <li><i class="fas fa-university"></i> Don Bosco Institute of Technology, Mumbai</li>
+                    <li><i class="fas fa-graduation-cap"></i> Current CGPA: 8.42/10</li>
+                    <li><i class="fas fa-envelope"></i> yashsj2006@gmail.com</li>
+                    <li><i class="fas fa-phone"></i> +91 9833038115</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="content-section">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>Languages</h3>
+                <p>Java, JavaScript, HTML, CSS</p>
+            </div>
+            <div class="skill-card">
+                <h3>Frameworks</h3>
+                <p>Spring Boot, Spring Data JPA, React.js, Node.js, Express.js, Vite</p>
+            </div>
+            <div class="skill-card">
+                <h3>Databases</h3>
+                <p>MySQL, Firebase</p>
+            </div>
+            <div class="skill-card">
+                <h3>APIs</h3>
+                <p>RESTful APIs, OpenWeatherMap, AQI, UK National Grid</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="content-section slider-section">
+        <h2 class="section-title">Full-Stack & Backend Systems</h2>
+        <div class="row-container">
+            <div class="slider">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="card-bg">
+                        <h3>Virtual Banking System</h3>
+                    </div>
+                    <div class="card-overlay">
+                        <h4>Virtual Banking System (VBS)</h4>
+                        <div class="tags">
+                            <span>Java</span><span>Spring Boot</span><span>MySQL</span>
+                        </div>
+                        <p>A comprehensive virtual banking backend system featuring secure transactions and user management.</p>
+                        <a href="https://github.com/yashsj2006/VBS" target="_blank" class="btn btn-round"><i class="fas fa-code"></i></a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="card-bg">
+                        <h3>Eco-Grid Scheduler</h3>
+                    </div>
+                    <div class="card-overlay">
+                        <h4>Eco-Grid: Smart Appliance Scheduler</h4>
+                        <div class="tags">
+                            <span>React</span><span>Node.js</span><span>Express</span><span>Recharts</span>
+                        </div>
+                        <p>Leverages the UK National Grid API to schedule smart appliances during optimal grid conditions.</p>
+                        <a href="https://eco-369.web.app" target="_blank" class="btn btn-round" title="Live Site"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="card-bg">
+                        <h3>Inventory Management</h3>
+                    </div>
+                    <div class="card-overlay">
+                        <h4>Inventory Management System</h4>
+                        <div class="tags">
+                            <span>React.js</span><span>Express.js</span><span>Firebase</span>
+                        </div>
+                        <p>Real-time inventory tracking, user authentication, and data sync with Firebase.</p>
+                        <a href="https://inventory--1234.web.app" target="_blank" class="btn btn-round" title="Live Site"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="section-title" style="margin-top: 2rem;">Live API Implementations</h2>
+        <div class="row-container">
+            <div class="slider">
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="card-bg">
+                        <h3>Weather Predictor</h3>
+                    </div>
+                    <div class="card-overlay">
+                        <h4>Weather Predictor</h4>
+                        <div class="tags">
+                            <span>JS Fetch</span><span>OpenWeatherMap API</span>
+                        </div>
+                        <p>Dynamic weather forecasting application pulling real-time meteorological data.</p>
+                        <a href="https://github.com/yashsj2006/weather-project" target="_blank" class="btn btn-round"><i class="fas fa-code"></i></a>
+                    </div>
+                </div>
+                <!-- Project 5 -->
+                <div class="project-card">
+                    <div class="card-bg">
+                        <h3>AQI Checker</h3>
+                    </div>
+                    <div class="card-overlay">
+                        <h4>AQI Checker</h4>
+                        <div class="tags">
+                            <span>HTML/CSS/JS</span><span>Air Quality API</span>
+                        </div>
+                        <p>Monitors global Air Quality Index and provides health advisory recommendations.</p>
+                        <a href="https://github.com/yashsj2006/AQI-checker" target="_blank" class="btn btn-round"><i class="fas fa-code"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="content-section">
+        <h2 class="section-title">Certifications</h2>
+        <div class="cert-grid">
+            <div class="cert-card">
+                <i class="fas fa-shield-alt cert-icon"></i>
+                <div class="cert-info">
+                    <h3>Technology & Cyber Security</h3>
+                    <p class="issuer">Deloitte Virtual Job Simulations</p>
+                    <span class="date">April 2026</span>
+                </div>
+            </div>
+            <div class="cert-card">
+                <i class="fas fa-robot cert-icon"></i>
+                <div class="cert-info">
+                    <h3>Build an AI Agent</h3>
+                    <p class="issuer">IBM SkillsBuild</p>
+                    <span class="date">March 2026</span>
+                </div>
+            </div>
+            <div class="cert-card">
+                <i class="fas fa-cloud cert-icon"></i>
+                <div class="cert-info">
+                    <h3>Intro to Gen AI & Gemini for Workspace</h3>
+                    <p class="issuer">Google Cloud / Simplilearn</p>
+                    <span class="date">Completed</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#">FAQ</a>
+                <a href="#">Help Center</a>
+                <a href="#">Terms of Use</a>
+                <a href="#">Privacy</a>
+            </div>
+            <div class="social-links">
+                <a href="https://github.com/yashsj2006" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="mailto:yashsj2006@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 Yash Sanjay. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
